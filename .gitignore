@@ -1,0 +1,17 @@
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+.env*
+*credentials*
+*.pem
+*.key
+# downloaded files
+raw/
+*.parquet
+# posts and charts, never pushed
+publishing/
+# local tooling and planning files
+.planning/
+.claude/
+CLAUDE.md
