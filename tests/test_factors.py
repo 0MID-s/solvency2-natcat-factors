@@ -72,6 +72,18 @@ def pairs(rows):
             for row in rows]
 
 
+def sections():
+    """Split the check sheet at its headings, for example {"Flood": "...", "Hail": "..."}."""
+    sheet = (ROOT / "docs" / "check-sheet.md").read_text(encoding="utf-8")
+    return dict(part.split("\n", 1) for part in sheet.split("\n## ")[1:])
+
+
+def table(text):
+    """Return the rows of the table in one section, without its header and its tick column."""
+    lines = [line.split("|")[1:-2] for line in text.splitlines() if line.startswith("| ")]
+    return [tuple(cell.strip() for cell in cells) for cells in lines[1:]]
+
+
 class FactorTests(unittest.TestCase):
     def setUp(self):
         self.rows = read("factors.csv")
@@ -123,6 +135,16 @@ class FactorTests(unittest.TestCase):
         ])
         self.assertTrue(all(row[5] in ("yes", "no") for row in found))
 
+    def test_check_sheet_shows_the_same_numbers(self):
+        shown = [(peril, *row) for peril in PLACES for row in table(sections()[peril.capitalize()])]
+        self.assertEqual(shown, [(row["peril"], row["code"], row["country"], row["old_factor_pct"] or "not listed",
+                                  row["new_factor_pct"]) for row in self.rows])
+        self.assertEqual(table(sections()["Car multipliers"]),
+                         [(row["peril"], row["old_multiplier"], row["new_multiplier"]) for row in self.cars])
 
-if __name__ == "__main__":
-    unittest.main()
+    def test_each_command_in_the_check_sheet_marks_only_its_own_table(self):
+        found = [(title, line) for title, text in sections().items()
+                 for line in text.splitlines() if line.startswith("sed ")]
+        expected = [(peril.capitalize(), f"sed -i '' '/^{peril},/s/,no$/,yes/' data/factors.csv") for peril in PLACES]
+        expected.append(("Car multipliers", "sed -i '' 's/,no$/,yes/' data/car_multipliers.csv"))
+        self.assertEqual(found, expected)
