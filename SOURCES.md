@@ -34,12 +34,12 @@ Only the Official Journal is legally binding. The consolidated texts are for ref
 
 | Source | Used for | Terms | Credit line |
 |---|---|---|---|
-| EU law | All factors and multipliers | [Commission Decision 2011/833/EU](https://publications.europa.eu/resource/celex/32011D0833), Articles 4 and 6. Reuse is allowed, also for commercial purposes, if the source is named and the meaning is not distorted. | Source: Commission Delegated Regulations (EU) 2015/35, (EU) 2019/981 and (EU) 2026/269, © European Union, https://eur-lex.europa.eu |
-| EIOPA documents | Later: a text on what the Dutch flood factor leaves out | [Legal notice of EIOPA](https://www.eiopa.europa.eu/legal-notice_en). Reproduction is allowed if EIOPA is named. This does not cover material that belongs to others. | Source: EIOPA - European Insurance and Occupational Pensions Authority, https://eiopa.europa.eu/ |
-| Eurostat country borders | Later: a map | [Eurostat's page on the borders](https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units). Use is allowed for non-commercial purposes only. The credit line belongs in the legend of the map and on the opening page of the publication. Commercial users need a licence from EuroGeographics. | © EuroGeographics for the administrative boundaries |
+| EU law | All factors and multipliers, and the rules explained in `LEARNING.md` and `docs/dutch-flood.md` | [Commission Decision 2011/833/EU](https://publications.europa.eu/resource/celex/32011D0833), Articles 4 and 6. Reuse is allowed, also for commercial purposes, if the source is named and the meaning is not distorted. | Source: Commission Delegated Regulations (EU) 2015/35, (EU) 2019/981 and (EU) 2026/269, © European Union, https://eur-lex.europa.eu |
+| [EIOPA's opinion of 30 January 2025](https://www.eiopa.europa.eu/document/download/13ce6bf5-44ce-41b1-bbb5-5ddddf81b6ac_en?filename=Opinion+on+the+2023+2024+Reassessment+exercise+of+the+nat+cat+standard+formula.pdf) (EIOPA-BoS-24/462) | `docs/dutch-flood.md`, in own words | [Legal notice of EIOPA](https://www.eiopa.europa.eu/legal-notice_en). Reproduction is allowed if EIOPA is named. This does not cover material that belongs to others. | Source: EIOPA - European Insurance and Occupational Pensions Authority, https://eiopa.europa.eu/ |
+| Eurostat country borders | A flood map that is not in this repository | [Eurostat's page on the borders](https://ec.europa.eu/eurostat/web/gisco/geodata/administrative-units). Use is allowed for non-commercial purposes only. The credit line belongs in the legend of the map and on the opening page of the publication. Commercial users need a licence from EuroGeographics. | © EuroGeographics for the administrative boundaries |
 | UK government's copy of Regulations 2015/35 and 2019/981 | A reading aid in the check sheet | [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/) | None needed, because nothing was copied from it |
 
-Nothing from EIOPA or Eurostat is in this repository yet.
+Nothing from Eurostat is in this repository.
 
 EUR-Lex has [its own legal notice](https://eur-lex.europa.eu/content/legal-notice/legal-notice.html). That page could not be read by a script, so its text was not checked for this table.
 
