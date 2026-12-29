@@ -23,7 +23,7 @@ def read(name):
 
 def read_workbook():
     """Return the formula and the value of each cell, for example {"Flood": {"E7": ("IF(...)", "unchanged")}}."""
-    with zipfile.ZipFile(ROOT / "resized-safe.xlsx") as file:
+    with zipfile.ZipFile(ROOT / "solvency2-natcat-factors.xlsx") as file:
         def tree(name):
             return ElementTree.fromstring(file.read("xl/" + name))
         texts = ["".join(text.itertext()) for text in tree("sharedStrings.xml")]

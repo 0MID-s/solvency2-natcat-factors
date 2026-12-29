@@ -1,6 +1,8 @@
-# The Resized Safe
+# Old Perils, New Numbers
 
-On 30 January 2027 the EU changes how much capital insurers need for natural disasters. This project compares every old and new country factor, taken from the law itself.
+**The EU's natural catastrophe factors for insurers, before and after 30 January 2027**
+
+On 30 January 2027 the EU changes how much capital insurers need for natural disasters. This project compares every old and new country factor, taken from the law itself. The factors cover five perils, the insurers' word for causes of loss: windstorm, earthquake, flood, hail and subsidence.
 
 A factor is the 1-in-200-year loss as a share of the sum insured in a country. It is part of the Solvency II standard formula, which insurers use if they have no approved internal model.
 
@@ -16,7 +18,7 @@ A factor is the 1-in-200-year loss as a share of the sum insured in a country. I
 
 | File | What it is |
 |---|---|
-| [resized-safe.xlsx](resized-safe.xlsx) | The workbook: a summary, one sheet for each peril, and notes. Changes and euro amounts are live formulas |
+| [solvency2-natcat-factors.xlsx](solvency2-natcat-factors.xlsx) | The workbook: a summary, one sheet for each peril, and notes. Changes and euro amounts are live formulas |
 | [data/factors.csv](data/factors.csv) | All 78 old and new factors, each with its place in the law |
 | [data/motor_multipliers.csv](data/motor_multipliers.csv) | How many times the law counts motor sums insured, for hail and flood |
 | [docs/dutch-flood.md](docs/dutch-flood.md) | What the Dutch flood factor leaves out, and why |

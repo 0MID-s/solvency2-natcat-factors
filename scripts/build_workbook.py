@@ -1,4 +1,4 @@
-"""Build resized-safe.xlsx from the two data files.
+"""Build solvency2-natcat-factors.xlsx from the two data files.
 
 .venv/bin/python scripts/build_workbook.py
 
@@ -118,7 +118,7 @@ def ranking_sheet(countries):
 
 def summary_sheet(countries):
     sheet, last = sheets["Summary"], 3 + len(countries)
-    sheet.write("A1", "The Resized Safe", style["title"])
+    sheet.write("A1", "Old Perils, New Numbers", style["title"])
     sheet.write("A2", "Old and new natural catastrophe factors in the EU's standard formula for insurers. The new ones apply from 30 January 2027.", style["text"])
     sheet.write("A4", "How many factors change", style["bold"])
     kinds = ("New", "Up", "Down", "Unchanged", "Missing")
@@ -153,8 +153,8 @@ def summary_sheet(countries):
 
 RANKED = ["Peril", "Country", "Old factor", "New factor", "Change, EUR", "Change, %"]
 LEFT = ("Code", "Country", "Old source", "New source", "Checked", "Peril", "Rank", "Key")
-book = xlsxwriter.Workbook(str(ROOT / "resized-safe.xlsx"))
-book.set_properties({"title": "The Resized Safe", "created": datetime(2026, 12, 29)})
+book = xlsxwriter.Workbook(str(ROOT / "solvency2-natcat-factors.xlsx"))
+book.set_properties({"title": "Old Perils, New Numbers", "created": datetime(2026, 12, 29)})
 HEAD = {"bold": True, "bg_color": "#f5f2ec", "bottom": 1}
 style = {name: book.add_format({"font_name": "Arial", "font_size": 10, **extra}) for name, extra in {
     "text": {"align": "left"}, "bold": {"bold": True}, "title": {"font_name": "Georgia", "font_size": 16, "bold": True},
@@ -181,4 +181,4 @@ for row, line in enumerate(NOTES.splitlines()):
 sheets["Notes"].set_column("A:A", 24)
 sheets["Notes"].set_column("B:B", 100)
 book.close()
-print("Wrote resized-safe.xlsx")
+print("Wrote solvency2-natcat-factors.xlsx")
