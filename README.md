@@ -2,14 +2,14 @@
 
 On 30 January 2027 the EU changes how much capital insurers need for natural disasters. This project compares every old and new country factor, taken from the law itself.
 
-A factor is the loss expected once in 200 years, as a share of everything insured in a country. It is part of the standard formula, which insurers use if they have no approved model of their own.
+A factor is the 1-in-200-year loss as a share of the sum insured in a country. It is part of the Solvency II standard formula, which insurers use if they have no approved internal model.
 
 ## What changes
 
 - **24 of 78 factors change:** 9 are new, 11 rise and 4 fall.
 - **Flood is new in seven countries:** Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Netherlands.
-- **The Dutch flood factor leaves out the main dikes,** because insurers there do not cover property when one fails. See [what the Dutch flood factor leaves out](docs/dutch-flood.md).
-- **For cars, the hail input at least doubles** in every country that already had a factor. The law will count car values 10 times instead of 5.
+- **The Dutch flood factor excludes primary dike failure.** Dutch insurers do not cover property against it, so owners retain that risk. See [what the Dutch flood factor leaves out](docs/dutch-flood.md).
+- **For motor, the hail input at least doubles** in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
 - **The largest rises are for windstorm** in Saint Martin, Guadeloupe and Martinique.
 
 ## What is in this folder
@@ -18,23 +18,23 @@ A factor is the loss expected once in 200 years, as a share of everything insure
 |---|---|
 | [resized-safe.xlsx](resized-safe.xlsx) | The workbook: a summary, one sheet for each peril, and notes. Changes and euro amounts are live formulas |
 | [data/factors.csv](data/factors.csv) | All 78 old and new factors, each with its place in the law |
-| [data/car_multipliers.csv](data/car_multipliers.csv) | How many times the law counts the value of cars, for hail and flood |
+| [data/motor_multipliers.csv](data/motor_multipliers.csv) | How many times the law counts motor sums insured, for hail and flood |
 | [docs/dutch-flood.md](docs/dutch-flood.md) | What the Dutch flood factor leaves out, and why |
 | [docs/check-sheet.md](docs/check-sheet.md) | Links to the law, to look up any number |
 | [SOURCES.md](SOURCES.md) | Sources, terms of use, and what was not compared |
-| [LEARNING.md](LEARNING.md) | The ideas behind the numbers, on one page |
+| [LEARNING.md](LEARNING.md) | The ideas and insurance terms behind the numbers |
 
 ## Limits
 
-- **A factor is not a charge.** The law adds zone weights, links between zones and countries, event scenarios and reinsurance. The euro amounts are per EUR 1 million insured, before all of that, for a portfolio spread like the whole country.
-- **Standard formula only.** Insurers with an approved model of their own calculate this differently.
+- **A factor is not a capital charge.** The law adds zone weights, correlations between zones and countries, event scenarios and reinsurance. The euro amounts are per EUR 1 million of sum insured, before all of that, for a portfolio spread like the whole country.
+- **Standard formula only.** Insurers with an approved internal model calculate this differently.
 - **Climate change is one reason among several.** The law also names new data and models (recital 56 of Regulation 2026/269).
-- **Old and new do not always count the same things.** Romania's new factors leave out what a national pool for homes covers.
+- **Old and new do not always count the same things.** Romania's new factors leave out what the national catastrophe pool for homes covers.
 - **The UK sets its own rules.** The EU table only has a factor for risks located there.
 
 ## How the numbers were checked
 
-A script read all 78 factors from two official versions of the law and found no differences with the data file. The two old car multipliers are pictures in the law, so they were read by eye. No person has compared every row by hand.
+A script read all 78 factors from two official versions of the law and found no differences with the data file. The two old motor multipliers are pictures in the law, so they were read by eye. No person has compared every row by hand.
 
 ```
 python3 scripts/read_law.py                    # compare with the law, needs internet
@@ -49,5 +49,7 @@ The workbook is built with `scripts/build_workbook.py`. It needs one package, li
 Source: Commission Delegated Regulations (EU) 2015/35, (EU) 2019/981 and (EU) 2026/269, © European Union, https://eur-lex.europa.eu. Only the Official Journal is legally binding.
 
 Source: EIOPA - European Insurance and Occupational Pensions Authority, https://eiopa.europa.eu/
+
+Source: EIOPA and ECB, Towards a European system for natural catastrophe risk management, December 2024
 
 **Use of AI:** Claude, an AI model, wrote the code and the first drafts of the texts, and read the two pictures in the law. The author chose the question and set the rules for data and sources.
