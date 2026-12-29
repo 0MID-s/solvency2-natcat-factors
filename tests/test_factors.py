@@ -87,7 +87,7 @@ def table(text):
 class FactorTests(unittest.TestCase):
     def setUp(self):
         self.rows = read("factors.csv")
-        self.cars = read("car_multipliers.csv")
+        self.motor = read("motor_multipliers.csv")
 
     def test_the_changes_are_the_known_ones_and_no_others(self):
         changed = [pair for pair in pairs(self.rows) if pair[2] != pair[3]]
@@ -127,8 +127,8 @@ class FactorTests(unittest.TestCase):
             self.assertTrue(row["country"])
             self.assertIn(row["checked"], ("script", "yes"))
 
-    def test_car_multipliers(self):
-        found = [tuple(row.values()) for row in self.cars]
+    def test_motor_multipliers(self):
+        found = [tuple(row.values()) for row in self.motor]
         self.assertEqual([row[:5] for row in found], [
             ("hail", "5", "10", "Regulation (EU) 2015/35 Article 124(7)", "Regulation (EU) 2026/269 Article 1(32)"),
             ("flood", "1.5", "1.5", "Regulation (EU) 2015/35 Article 123(7)", "Regulation (EU) 2026/269 Article 1(31)"),
@@ -139,5 +139,5 @@ class FactorTests(unittest.TestCase):
         shown = [(peril, *row) for peril in PLACES for row in table(sections()[peril.capitalize()])]
         self.assertEqual(shown, [(row["peril"], row["code"], row["country"], row["old_factor_pct"] or "not listed",
                                   row["new_factor_pct"]) for row in self.rows])
-        self.assertEqual(table(sections()["Car multipliers"]),
-                         [(row["peril"], row["old_multiplier"], row["new_multiplier"]) for row in self.cars])
+        self.assertEqual(table(sections()["Motor multipliers"]),
+                         [(row["peril"], row["old_multiplier"], row["new_multiplier"]) for row in self.motor])

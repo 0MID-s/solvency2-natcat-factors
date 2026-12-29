@@ -1,6 +1,6 @@
 # Look up any factor in the law
 
-This sheet shows every number in `data/factors.csv` and `data/car_multipliers.csv`, with links to the law. A script compared all 78 factors with two official versions of the law and found no differences. Use the sheet to look up a number yourself.
+This sheet shows every number in `data/factors.csv` and `data/motor_multipliers.csv`, with links to the law. A script compared all 78 factors with two official versions of the law and found no differences. Use the sheet to look up a number yourself.
 
 "Old" is the law that applies until 29 January 2027. "New" is the law that applies from 30 January 2027. All factors are in per cent.
 
@@ -139,9 +139,9 @@ This sheet shows every number in `data/factors.csv` and `data/car_multipliers.cs
 | FR | France | 0.05 | 0.06 |
 | BE | Belgium | not listed | 0.02 |
 
-## Car multipliers
+## Motor multipliers
 
-For hail and flood, the law counts the insured value of cars more than once. This table shows how many times.
+For hail and flood, the law counts motor sums insured more than once. This table shows how many times.
 
 - Old: Regulation (EU) 2015/35, Article 124(7) for hail and Article 123(7) for flood. Short pages of the UK government: [hail](https://www.legislation.gov.uk/eur/2015/35/article/124/adopted?view=plain) and [flood](https://www.legislation.gov.uk/eur/2015/35/article/123/adopted?view=plain), or the [official act](https://eur-lex.europa.eu/eli/reg_del/2015/35/oj). In paragraph 7 the formula is a picture. The multiplier stands before SI(motor).
 - New: Regulation (EU) 2026/269, Article 1, point (32) for hail and point (31) for flood. [Official act](https://eur-lex.europa.eu/eli/reg_del/2026/269/oj). Search for: "in Article 124(7)" and "in Article 123(7)". The multiplier stands before SI(motor): `10` for hail and `1,5` for flood.

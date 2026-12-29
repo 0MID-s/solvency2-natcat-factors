@@ -39,7 +39,7 @@ def read_workbook():
 
 
 def expected(row, times=(1, 1)):
-    """Old, new and change in euros per EUR 1 million insured, and the change in per cent, from the data file."""
+    """Old, new and change in euros per EUR 1 million of sum insured, and the change in per cent, from the data file."""
     old, new = (Decimal(row[key] or 0) * 10000 * Decimal(count) for key, count in zip(("old_factor_pct", "new_factor_pct"), times))
     return [float(old), float(new), float(new - old), float(new / old - 1) if old else "new"]
 
@@ -53,7 +53,7 @@ class WorkbookTests(unittest.TestCase):
     def setUp(self):
         self.book = read_workbook()
         self.rows = {peril: [row for row in read("factors.csv") if row["peril"] == peril.lower()] for peril in PERILS}
-        self.cars = {row["peril"].capitalize(): (row["old_multiplier"], row["new_multiplier"]) for row in read("car_multipliers.csv")}
+        self.motor = {row["peril"].capitalize(): (row["old_multiplier"], row["new_multiplier"]) for row in read("motor_multipliers.csv")}
 
     def same(self, found, wanted):
         for one, other in zip(found, wanted, strict=True):
@@ -66,13 +66,13 @@ class WorkbookTests(unittest.TestCase):
                 old = float(row["old_factor_pct"]) / 100 if row["old_factor_pct"] else "not listed"
                 wanted = [row["code"], row["country"], old, float(row["new_factor_pct"]) / 100, kind(row), *expected(row)]
                 self.same([sheet[f"{column}{r}"][1] for column in "ABCDEFGHI"], wanted)
-                if peril in self.cars:
-                    self.same([sheet[f"{column}{r}"][1] for column in "JKLM"], expected(row, self.cars[peril]))
+                if peril in self.motor:
+                    self.same([sheet[f"{column}{r}"][1] for column in "JKLM"], expected(row, self.motor[peril]))
             self.assertNotIn(f"A{r + 1}", sheet)
 
     def test_everything_calculated_is_a_live_formula(self):
         places = [(peril, f"{column}{r}") for peril in PERILS for r in range(7, 7 + len(self.rows[peril]))
-                  for column in ("EFGHIJKLM" if peril in self.cars else "EFGHI")]
+                  for column in ("EFGHIJKLM" if peril in self.motor else "EFGHI")]
         places += [("Summary", f"{column}{r}") for r in (*range(6, 12), *range(16, 36), *range(40, 44)) for column in "BCDEFG"]
         places += [("Ranking", f"{column}{r}") for r in range(4, 82) for column in "ACDEFG"]
         for sheet, cell in places:
@@ -94,7 +94,7 @@ class WorkbookTests(unittest.TestCase):
         self.assertEqual((len(rises), len(falls)), (20, 4))
 
     def test_limits_are_next_to_the_euro_columns(self):
-        limit = "per EUR 1 million insured, before zone weights and spreading, for a portfolio spread like the whole country"
+        limit = "per EUR 1 million of sum insured, before zone weights and diversification, for a portfolio spread like the whole country"
         for name, cells in [(peril, ["A2"]) for peril in PERILS] + [("Summary", ["A14", "A38"])]:
             for cell in cells:
                 self.assertIn(limit, self.book[name][cell][1])

@@ -15,7 +15,7 @@ import xlsxwriter
 ROOT = Path(__file__).resolve().parent.parent
 PERILS = ("Windstorm", "Earthquake", "Flood", "Hail", "Subsidence")
 FIRST = 7  # the first row with a country on each peril sheet
-LIMIT = "per EUR 1 million insured, before zone weights and spreading, for a portfolio spread like the whole country"
+LIMIT = "per EUR 1 million of sum insured, before zone weights and diversification, for a portfolio spread like the whole country"
 
 # The calculated columns: heading, formula (# stands for the row) and format
 CHANGE = [("Change", '=IF(COUNT(D#)=0,"missing",IF(C#="not listed","new",IF(COUNT(C#)=0,"missing",'
@@ -24,21 +24,21 @@ PROPERTY = [("Old, EUR", '=IF(E#="missing",E#,IF(E#="new",0,C#*1000000))', "euro
             ("New, EUR", '=IF(E#="missing",E#,D#*1000000)', "euro"),
             ("Change, EUR", '=IF(E#="missing",E#,G#-F#)', "change"),
             ("Change, %", '=IF(OR(E#="new",E#="missing"),E#,D#/C#-1)', "percent")]
-CARS = [("Old, EUR", '=IF(E#="missing",E#,F#*C$4)', "euro"),
-        ("New, EUR", '=IF(E#="missing",E#,G#*D$4)', "euro"),
-        ("Change, EUR", '=IF(E#="missing",E#,K#-J#)', "change"),
-        ("Change, %", '=IF(OR(E#="new",E#="missing"),E#,K#/J#-1)', "percent")]
+MOTOR = [("Old, EUR", '=IF(E#="missing",E#,F#*C$4)', "euro"),
+         ("New, EUR", '=IF(E#="missing",E#,G#*D$4)', "euro"),
+         ("Change, EUR", '=IF(E#="missing",E#,K#-J#)', "change"),
+         ("Change, %", '=IF(OR(E#="new",E#="missing"),E#,K#/J#-1)', "percent")]
 
 NOTES = """What this is|The old and new natural catastrophe factors in the EU's standard formula for insurers. The new ones apply from 30 January 2027.
-Factor|The loss expected once in 200 years, as a share of everything insured in that country.
-Not a charge|A factor is one input. The law adds zone weights, links between zones and countries, event scenarios and reinsurance. No amount here is what an insurer pays.
+Factor|The 1-in-200-year loss as a share of the sum insured in that country.
+Not a charge|A factor is one input. The law adds zone weights, correlations between zones and countries, event scenarios and reinsurance. No amount here is an insurer's capital requirement.
 Standard formula only|Insurers with an approved internal model calculate this in their own way.
 Not listed, new|The old law had no factor for that country, so there is no change in per cent.
-Country|A factor applies to what is insured in that country, wherever in the EU the insurer is based. The codes are the law's own.
+Country|A factor applies to the sums insured in that country, wherever in the EU the insurer is based. The codes are the law's own.
 United Kingdom|The EU table has a factor for risks in the UK. The UK sets its own rules for its insurers.
-Cars|For hail and flood, the law counts the insured value of cars more than once. For hail this goes from 5 to 10 times, so the hail input for cars at least doubles where a factor existed.
+Motor|For hail and flood, the law counts motor sums insured more than once. For hail this goes from 5 to 10 times, so the hail input for motor at least doubles where a factor existed.
 Colours|Blue numbers come from the law. Black numbers are formulas.
-Checked|A script compared every factor with two official versions of the law. The two old car multipliers are pictures in the law and were read by eye.
+Checked|A script compared every factor with two official versions of the law. The two old motor multipliers are pictures in the law and were read by eye.
 Source|Commission Delegated Regulations (EU) 2015/35, (EU) 2019/981 and (EU) 2026/269, © European Union, https://eur-lex.europa.eu"""
 
 
@@ -58,7 +58,7 @@ def results(old, new, times):
         return ["missing"] * 9
     is_new = old == "not listed"
     found = ["new" if is_new else "up" if new > old else "down" if new < old else "unchanged"]
-    for count_old, count_new in ((1, 1), times):  # property, then cars
+    for count_old, count_new in ((1, 1), times):  # property, then motor
         before, after = (0 if is_new else old) * 1000000 * count_old, new * 1000000 * count_new
         found += [before, after, after - before, "new" if is_new else after / before - 1]
     return found
@@ -69,20 +69,20 @@ def heading(sheet, row, words):
         sheet.write(row - 1, column, word, style["center" if word == "Change" else "left" if word in LEFT else "right"])
 
 
-def peril_sheet(peril, rows, cars):
+def peril_sheet(peril, rows, motor):
     """Write one peril. Return its countries for the ranking: peril, row, country, old, new and results."""
     sheet, countries = sheets[peril], []
     sheet.write("A1", f"{peril}: old and new factors", style["title"])
     sheet.write("A2", f"Euro columns: {LIMIT}.", style["text"])
     if peril == "Hail":
-        sheet.write("A3", "For cars, hail rises in every country, also where the factor is unchanged, because the law counts cars 10 times instead of 5.", style["text"])
+        sheet.write("A3", "For motor, hail rises in every country, also where the factor is unchanged, because the law counts motor sums insured 10 times instead of 5.", style["text"])
     sheet.write("F5", "Property", style["bold"])
-    times = [float(cars[key]) for key in ("old_multiplier", "new_multiplier")] if cars else (1, 1)
-    if cars:
-        sheet.write("J5", "Cars", style["bold"])
-        sheet.write("A4", "Times the law counts cars", style["bold"])
+    times = [float(motor[key]) for key in ("old_multiplier", "new_multiplier")] if motor else (1, 1)
+    if motor:
+        sheet.write("J5", "Motor", style["bold"])
+        sheet.write("A4", "Motor multiplier", style["bold"])
         sheet.write_row("C4", times, style["times"])
-    columns = CHANGE + PROPERTY + (CARS if cars else [])
+    columns = CHANGE + PROPERTY + (MOTOR if motor else [])
     heading(sheet, FIRST - 1, ["Code", "Country", "Old factor", "New factor", *(c[0] for c in columns), "Old source", "New source", "Checked"])
     for r, row in enumerate(rows, FIRST):
         old, new = factor(row["old_factor_pct"], row["old_source"]), factor(row["new_factor_pct"], row["new_source"])
@@ -147,7 +147,7 @@ def summary_sheet(countries):
                                     f'MATCH({pick}(Ranking!$A$4:$A${last},$A{r}),Ranking!$A$4:$A${last},0)))', style[look], value)
             r += 1
         r += 1
-    sheet.write(f"A{r}", "Cars are not ranked here. For cars, hail rises in every country: see the Hail sheet.", style["text"])
+    sheet.write(f"A{r}", "Motor is not ranked here. For motor, hail rises in every country: see the Hail sheet.", style["text"])
     sheet.set_column("A:G", 14)
 
 
@@ -170,7 +170,7 @@ for sheet in sheets.values():
     sheet.set_paper(9)  # A4
     sheet.fit_to_pages(1, 0)
 
-factors, multipliers = read("factors.csv"), {row["peril"]: row for row in read("car_multipliers.csv")}
+factors, multipliers = read("factors.csv"), {row["peril"]: row for row in read("motor_multipliers.csv")}
 everything = []
 for peril in PERILS:
     everything += peril_sheet(peril, [row for row in factors if row["peril"] == peril.lower()], multipliers.get(peril.lower()))
