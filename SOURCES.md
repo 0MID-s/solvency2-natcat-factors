@@ -23,10 +23,10 @@ All numbers come from three EU regulations, published in the Official Journal of
 How the numbers were checked:
 
 1. The script `scripts/read_law.py` read the factors from the two acts on the website of the EU Publications Office.
-2. The same script read them again from two other official texts: the consolidated Regulation 2015/35, in the versions of 14 November 2024 and 30 January 2027. Both ways gave the same 78 pairs on 28 December 2026.
-3. The car multipliers were typed by hand, because the old ones are pictures in the law.
+2. The same script read them again from two other official texts: the consolidated Regulation 2015/35, in the versions of 14 November 2024 and 30 January 2027. Both ways gave the same 78 pairs on 28 and 29 December 2026.
+3. A script cannot read the two old car multipliers, because they are pictures in the law. Claude, an AI model, read them from the pictures. The new ones are in the text of the 2026 act.
 4. The tests compare the data files with numbers that were typed separately.
-5. The column `checked` says `yes` only after a person has compared that row with the law.
+5. The column `checked` says how a row was compared with the law: `script` (by the script), `by eye` (Claude read a picture) or `yes` (a person compared it too). So far no row says `yes`.
 
 Only the Official Journal is legally binding. The consolidated texts are for reference.
 

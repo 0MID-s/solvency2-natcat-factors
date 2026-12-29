@@ -79,8 +79,8 @@ def sections():
 
 
 def table(text):
-    """Return the rows of the table in one section, without its header and its tick column."""
-    lines = [line.split("|")[1:-2] for line in text.splitlines() if line.startswith("| ")]
+    """Return the rows of the table in one section, without its header."""
+    lines = [line.split("|")[1:-1] for line in text.splitlines() if line.startswith("| ")]
     return [tuple(cell.strip() for cell in cells) for cells in lines[1:]]
 
 
@@ -125,7 +125,7 @@ class FactorTests(unittest.TestCase):
             self.assertEqual(row["old_source"], f"Regulation (EU) 2019/981 {old_place}{ending}")
             self.assertEqual(row["new_source"], f"Regulation (EU) 2026/269 {new_place}")
             self.assertTrue(row["country"])
-            self.assertIn(row["checked"], ("yes", "no"))
+            self.assertIn(row["checked"], ("script", "yes"))
 
     def test_car_multipliers(self):
         found = [tuple(row.values()) for row in self.cars]
@@ -133,7 +133,7 @@ class FactorTests(unittest.TestCase):
             ("hail", "5", "10", "Regulation (EU) 2015/35 Article 124(7)", "Regulation (EU) 2026/269 Article 1(32)"),
             ("flood", "1.5", "1.5", "Regulation (EU) 2015/35 Article 123(7)", "Regulation (EU) 2026/269 Article 1(31)"),
         ])
-        self.assertTrue(all(row[5] in ("yes", "no") for row in found))
+        self.assertTrue(all(row[5] in ("by eye", "yes") for row in found))
 
     def test_check_sheet_shows_the_same_numbers(self):
         shown = [(peril, *row) for peril in PLACES for row in table(sections()[peril.capitalize()])]
@@ -141,10 +141,3 @@ class FactorTests(unittest.TestCase):
                                   row["new_factor_pct"]) for row in self.rows])
         self.assertEqual(table(sections()["Car multipliers"]),
                          [(row["peril"], row["old_multiplier"], row["new_multiplier"]) for row in self.cars])
-
-    def test_each_command_in_the_check_sheet_marks_only_its_own_table(self):
-        found = [(title, line) for title, text in sections().items()
-                 for line in text.splitlines() if line.startswith("sed ")]
-        expected = [(peril.capitalize(), f"sed -i '' '/^{peril},/s/,no$/,yes/' data/factors.csv") for peril in PLACES]
-        expected.append(("Car multipliers", "sed -i '' 's/,no$/,yes/' data/car_multipliers.csv"))
-        self.assertEqual(found, expected)

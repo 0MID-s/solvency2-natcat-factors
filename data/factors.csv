@@ -1,79 +1,79 @@
 peril,code,country,old_factor_pct,new_factor_pct,old_source,new_source,checked
-windstorm,AT,Austria,0.06,0.06,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,BE,Belgium,0.16,0.16,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,CZ,Czechia,0.04,0.04,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,CH,Switzerland,0.09,0.09,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,DK,Denmark,0.25,0.25,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,FI,Finland,0.04,0.04,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,FR,France,0.12,0.12,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,DE,Germany,0.07,0.07,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,HU,Hungary,0.02,0.02,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,IS,Iceland,0.03,0.06,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,IE,Ireland,0.22,0.22,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,LU,Luxembourg,0.12,0.12,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,NL,Netherlands,0.18,0.18,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,NO,Norway,0.08,0.08,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,PL,Poland,0.04,0.03,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,SI,Slovenia,0.04,0.04,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,ES,Spain,0.01,0.01,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,SE,Sweden,0.085,0.085,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,UK,United Kingdom,0.17,0.17,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,GU,Guadeloupe,2.74,6.00,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,MA,Martinique,3.19,5.00,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,SM,Saint Martin,5.16,10.00,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-windstorm,RE,Réunion,2.50,2.50,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,no
-earthquake,AT,Austria,0.10,0.10,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,BE,Belgium,0.02,0.02,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,BG,Bulgaria,1.60,1.60,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,CR,Croatia,1.60,1.60,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,CY,Cyprus,2.12,2.12,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,CZ,Czechia,0.10,0.10,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,CH,Switzerland,0.25,0.25,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,FR,France,0.06,0.06,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,DE,Germany,0.10,0.10,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,HE,Greece,1.75,1.75,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,HU,Hungary,0.20,0.20,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,IT,Italy,0.77,0.77,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,MT,Malta,1.00,1.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,PT,Portugal,1.20,1.20,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,RO,Romania,1.70,1.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,SK,Slovakia,0.16,0.16,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,SI,Slovenia,1.00,1.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,GU,Guadeloupe,4.09,4.09,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,MA,Martinique,4.71,4.71,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-earthquake,SM,Saint Martin,5.00,5.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,no
-flood,AT,Austria,0.13,0.13,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,BE,Belgium,0.10,0.12,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,BG,Bulgaria,0.15,0.15,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,CZ,Czechia,0.30,0.25,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,CH,Switzerland,0.30,0.30,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,DE,Germany,0.20,0.20,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,FR,France,0.12,0.12,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,HU,Hungary,0.25,0.25,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,IT,Italy,0.15,0.15,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,PL,Poland,0.16,0.16,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,RO,Romania,0.30,0.13,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,SI,Slovenia,0.30,0.30,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,SK,Slovakia,0.35,0.35,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,UK,United Kingdom,0.12,0.12,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,no
-flood,LU,Luxembourg,,0.13,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-flood,IE,Ireland,,0.17,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-flood,NL,Netherlands,,0.035,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-flood,NO,Norway,,0.05,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-flood,SE,Sweden,,0.045,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-flood,FI,Finland,,0.04,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-flood,DK,Denmark,,0.04,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,no
-hail,AT,Austria,0.08,0.08,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,BE,Belgium,0.03,0.035,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,CZ,Czechia,0.045,0.045,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,CH,Switzerland,0.06,0.06,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,FR,France,0.01,0.02,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,DE,Germany,0.02,0.03,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,IT,Italy,0.05,0.05,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,LU,Luxembourg,0.03,0.10,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,NL,Netherlands,0.02,0.03,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,ES,Spain,0.01,0.01,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,SI,Slovenia,0.08,0.08,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,no
-hail,PL,Poland,,0.02,Regulation (EU) 2019/981 Annex VI: not listed,Regulation (EU) 2026/269 Annex V,no
-subsidence,FR,France,0.05,0.06,Regulation (EU) 2019/981 Article 1(27),Regulation (EU) 2026/269 Annex VI,no
-subsidence,BE,Belgium,,0.02,Regulation (EU) 2019/981 Article 1(27): not listed,Regulation (EU) 2026/269 Annex VI,no
+windstorm,AT,Austria,0.06,0.06,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,BE,Belgium,0.16,0.16,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,CZ,Czechia,0.04,0.04,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,CH,Switzerland,0.09,0.09,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,DK,Denmark,0.25,0.25,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,FI,Finland,0.04,0.04,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,FR,France,0.12,0.12,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,DE,Germany,0.07,0.07,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,HU,Hungary,0.02,0.02,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,IS,Iceland,0.03,0.06,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,IE,Ireland,0.22,0.22,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,LU,Luxembourg,0.12,0.12,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,NL,Netherlands,0.18,0.18,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,NO,Norway,0.08,0.08,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,PL,Poland,0.04,0.03,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,SI,Slovenia,0.04,0.04,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,ES,Spain,0.01,0.01,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,SE,Sweden,0.085,0.085,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,UK,United Kingdom,0.17,0.17,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,GU,Guadeloupe,2.74,6.00,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,MA,Martinique,3.19,5.00,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,SM,Saint Martin,5.16,10.00,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+windstorm,RE,Réunion,2.50,2.50,Regulation (EU) 2019/981 Annex III,Regulation (EU) 2026/269 Annex II,script
+earthquake,AT,Austria,0.10,0.10,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,BE,Belgium,0.02,0.02,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,BG,Bulgaria,1.60,1.60,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,CR,Croatia,1.60,1.60,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,CY,Cyprus,2.12,2.12,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,CZ,Czechia,0.10,0.10,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,CH,Switzerland,0.25,0.25,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,FR,France,0.06,0.06,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,DE,Germany,0.10,0.10,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,HE,Greece,1.75,1.75,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,HU,Hungary,0.20,0.20,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,IT,Italy,0.77,0.77,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,MT,Malta,1.00,1.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,PT,Portugal,1.20,1.20,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,RO,Romania,1.70,1.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,SK,Slovakia,0.16,0.16,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,SI,Slovenia,1.00,1.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,GU,Guadeloupe,4.09,4.09,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,MA,Martinique,4.71,4.71,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+earthquake,SM,Saint Martin,5.00,5.00,Regulation (EU) 2019/981 Annex IV,Regulation (EU) 2026/269 Annex III,script
+flood,AT,Austria,0.13,0.13,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,BE,Belgium,0.10,0.12,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,BG,Bulgaria,0.15,0.15,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,CZ,Czechia,0.30,0.25,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,CH,Switzerland,0.30,0.30,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,DE,Germany,0.20,0.20,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,FR,France,0.12,0.12,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,HU,Hungary,0.25,0.25,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,IT,Italy,0.15,0.15,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,PL,Poland,0.16,0.16,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,RO,Romania,0.30,0.13,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,SI,Slovenia,0.30,0.30,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,SK,Slovakia,0.35,0.35,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,UK,United Kingdom,0.12,0.12,Regulation (EU) 2019/981 Annex V,Regulation (EU) 2026/269 Annex IV,script
+flood,LU,Luxembourg,,0.13,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+flood,IE,Ireland,,0.17,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+flood,NL,Netherlands,,0.035,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+flood,NO,Norway,,0.05,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+flood,SE,Sweden,,0.045,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+flood,FI,Finland,,0.04,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+flood,DK,Denmark,,0.04,Regulation (EU) 2019/981 Annex V: not listed,Regulation (EU) 2026/269 Annex IV,script
+hail,AT,Austria,0.08,0.08,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,BE,Belgium,0.03,0.035,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,CZ,Czechia,0.045,0.045,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,CH,Switzerland,0.06,0.06,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,FR,France,0.01,0.02,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,DE,Germany,0.02,0.03,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,IT,Italy,0.05,0.05,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,LU,Luxembourg,0.03,0.10,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,NL,Netherlands,0.02,0.03,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,ES,Spain,0.01,0.01,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,SI,Slovenia,0.08,0.08,Regulation (EU) 2019/981 Annex VI,Regulation (EU) 2026/269 Annex V,script
+hail,PL,Poland,,0.02,Regulation (EU) 2019/981 Annex VI: not listed,Regulation (EU) 2026/269 Annex V,script
+subsidence,FR,France,0.05,0.06,Regulation (EU) 2019/981 Article 1(27),Regulation (EU) 2026/269 Annex VI,script
+subsidence,BE,Belgium,,0.02,Regulation (EU) 2019/981 Article 1(27): not listed,Regulation (EU) 2026/269 Annex VI,script

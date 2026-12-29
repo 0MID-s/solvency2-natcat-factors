@@ -110,7 +110,7 @@ def create(law):
             old_place, new_place = PLACES[peril]
             old_source = f"Regulation (EU) 2019/981 {old_place}" + ("" if old else ": not listed")
             new_source = f"Regulation (EU) 2026/269 {new_place}"
-            writer.writerow([peril, code, COUNTRIES[code], old, new, old_source, new_source, "no"])
+            writer.writerow([peril, code, COUNTRIES[code], old, new, old_source, new_source, "script"])
 
 
 def numbers(pair):
