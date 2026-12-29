@@ -4,7 +4,7 @@ From 30 January 2027 the EU's standard formula for insurers has a flood factor f
 
 **Excluded: primary dike failure.** Primary dikes hold back the North Sea, the large rivers and the lakes. Dutch insurers cover property against floods from heavy rain, small rivers and canals, but not against the failure of a primary dike (4.34). EIOPA, the EU's insurance authority, therefore did not consider this risk (4.35), and the factor does not include it (4.72).
 
-**Who carries the risk.** For property, this risk is not transferred to insurers. Households, businesses and other organisations retain it. The government can compensate part of the damage and decides how much (4.34). Compensation has a known side effect, moral hazard: people who expect it may buy less cover (joint paper, p. 11).
+**Who carries the risk.** For property, this risk is not transferred to insurers. Households, businesses and other organisations retain it. The government can compensate part of the damage and decides how much (4.34). People who expect compensation may buy less cover, which is called moral hazard (joint paper, p. 11).
 
 **Two details**
 
@@ -15,7 +15,7 @@ From 30 January 2027 the EU's standard formula for insurers has a flood factor f
 
 **The same logic in Romania.** Home insurance is compulsory there, and a national pool, PAID, carries most flood risk of homes (4.28). Compulsory cover is meant to limit adverse selection, where low-risk owners stay out and mainly high-risk owners are insured (joint paper, p. 19). The new flood factor leaves out what the pool covers, and the old one did not. It falls from 0.30% to 0.13% (4.29, 4.45).
 
-**What it means.** The factor measures insured risk, which is its purpose. A low factor is no proof of a low flood hazard.
+**What it means.** The factor measures insured risk, which is its purpose, so a low factor does not prove that the flood hazard is low.
 
 ---
 

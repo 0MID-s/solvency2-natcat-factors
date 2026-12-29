@@ -2,7 +2,7 @@
 
 **Solvency II** is the EU's rulebook for insurers. It asks each insurer to hold enough capital for a very bad year. That amount is the solvency capital requirement, or SCR.
 
-**Once in 200 years.** The SCR must cover losses over the next 12 months with 99.5% certainty. This measure is called value at risk (Article 101(3) of Directive 2009/138/EC). The other 0.5% is 1 in 200. It is a chance for each year and not a timetable: over 30 years, the chance of at least one such year is about 14%.
+**Once in 200 years.** The SCR must cover losses over the next 12 months with 99.5% certainty. This measure is called value at risk (Article 101(3) of Directive 2009/138/EC). The other 0.5% is 1 in 200. That is the chance in each single year. Over 30 years, the chance of at least one such year is about 14%.
 
 **Standard formula or internal model.** An insurer uses the standard formula, or its own internal model if the supervisor approves it. This project covers only the standard formula.
 
@@ -33,9 +33,9 @@ Bad years for different risks rarely come together, so the total is smaller than
 | Protection gap | Economic losses that are not insured | It is wider where a risk is excluded |
 | Accumulation | One event causes many claims at once | A primary dike failure can hit thousands of homes |
 | Moral hazard | People take more risk, or buy less cover, because someone else pays for the loss | Owners who expect government compensation may buy less cover |
-| Adverse selection | Low-risk owners stay out, so mainly high-risk owners are insured | One reason why cover is compulsory in Romania |
+| Adverse selection | Low-risk owners stay out, so mainly high-risk owners are insured | Compulsory cover, as in Romania, limits it |
 
-**Be careful with the last two.** They do not explain the low Dutch factor. EIOPA's reason is simpler: insurers do not cover the risk (4.35). Both terms describe how people react to who carries the risk. Source: [EIOPA and ECB, December 2024](https://www.ecb.europa.eu/pub/pdf/other/ecb.climateinsuranceprotectiongap_EIOPA202412~6403e0de2b.en.pdf), pages 11 and 19.
+**Be careful with the last two.** They do not explain the low Dutch factor: EIOPA left the risk out because insurers do not cover it (4.35). They describe how owners behave. The source is a [paper by EIOPA and the ECB](https://www.ecb.europa.eu/pub/pdf/other/ecb.climateinsuranceprotectiongap_EIOPA202412~6403e0de2b.en.pdf) of December 2024, pages 11 and 19. It says that compulsory cover limits adverse selection, and does not say why Romania made its cover compulsory.
 
 ## Questions you may get
 

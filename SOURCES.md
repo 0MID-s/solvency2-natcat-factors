@@ -61,4 +61,4 @@ EUR-Lex has [its own legal notice](https://eur-lex.europa.eu/content/legal-notic
 
 "Not listed" in the data file means that the old law had no factor for that country and peril. "Not found" would mean that a number should be in the law but could not be found. Such a number would stay empty in the data file and be listed here.
 
-None. Every number was found in the law.
+No number is missing: every one was found in the law.

@@ -8,11 +8,11 @@ A factor is the 1-in-200-year loss as a share of the sum insured in a country. I
 
 ## What changes
 
-- **24 of 78 factors change:** 9 are new, 11 rise and 4 fall.
-- **Flood is new in seven countries:** Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Netherlands.
-- **The Dutch flood factor excludes primary dike failure.** Dutch insurers do not cover property against it, so owners retain that risk. See [what the Dutch flood factor leaves out](docs/dutch-flood.md).
-- **For motor, the hail input at least doubles** in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
-- **The largest rises are for windstorm** in Saint Martin, Guadeloupe and Martinique.
+- 24 of 78 factors change: 9 are new, 11 rise and 4 fall.
+- Flood is new in seven countries: Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Netherlands.
+- The Dutch flood factor excludes primary dike failure. Dutch insurers do not cover property against it, so owners retain that risk. See [what the Dutch flood factor leaves out](docs/dutch-flood.md).
+- For motor, the hail input at least doubles in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
+- The largest rises are for windstorm in Saint Martin, Guadeloupe and Martinique.
 
 ## What is in this folder
 
@@ -28,11 +28,11 @@ A factor is the 1-in-200-year loss as a share of the sum insured in a country. I
 
 ## Limits
 
-- **A factor is not a capital charge.** The law adds zone weights, correlations between zones and countries, event scenarios and reinsurance. The euro amounts are per EUR 1 million of sum insured, before all of that, for a portfolio spread like the whole country.
-- **Standard formula only.** Insurers with an approved internal model calculate this differently.
-- **Climate change is one reason among several.** The law also names new data and models (recital 56 of Regulation 2026/269).
-- **Old and new do not always count the same things.** Romania's new factors leave out what the national catastrophe pool for homes covers.
-- **The UK sets its own rules.** The EU table only has a factor for risks located there.
+- A factor is not a capital charge. The law adds zone weights, correlations between zones and countries, event scenarios and reinsurance. The euro amounts are per EUR 1 million of sum insured, before all of that, for a portfolio spread like the whole country.
+- This covers the standard formula only. Insurers with an approved internal model calculate this differently.
+- Climate change is one of several reasons for the changes. The law also names new data and models (recital 56 of Regulation 2026/269).
+- The old and new factors do not always count the same things. Romania's new factors leave out what the national catastrophe pool for homes covers.
+- The UK sets its own rules. The EU table only has a factor for risks located there.
 
 ## How the numbers were checked
 
