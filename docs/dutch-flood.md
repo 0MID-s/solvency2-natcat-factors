@@ -4,7 +4,7 @@ From 30 January 2027 the EU's standard formula for insurers has a flood factor f
 
 **Excluded: primary dike failure.** Primary dikes hold back the North Sea, the large rivers and the lakes. Dutch insurers cover property against floods from heavy rain, small rivers and canals, but not against the failure of a primary dike (4.34). EIOPA, the EU's insurance authority, therefore did not consider this risk (4.35), and the factor does not include it (4.72).
 
-**Who carries the risk.** For property, this risk is not transferred to insurers. Households, businesses and other organisations retain it. The government can compensate part of the damage and decides how much (4.34). People who expect compensation may buy less cover, which is called moral hazard (joint paper, p. 11).
+**Who carries the risk.** For property, this risk is not transferred to insurers. Households, businesses and other organisations retain it. The government can compensate part of the damage and decides how much, but the law applies only to uninsurable risks (4.34). That should limit moral hazard, where people buy less cover because they expect compensation (joint paper, p. 11).
 
 **Two details**
 

@@ -6,13 +6,30 @@ On 30 January 2027 the EU changes how much capital insurers need for natural dis
 
 A factor is the 1-in-200-year loss as a share of the sum insured in a country. It is part of the Solvency II standard formula, which insurers use if they have no approved internal model.
 
-## What changes
+## Findings
 
-- 24 of 78 factors change: 9 are new, 11 rise and 4 fall.
-- Flood is new in seven countries: Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Netherlands.
-- The Dutch flood factor excludes primary dike failure. Dutch insurers do not cover property against it, so owners retain that risk. See [what the Dutch flood factor leaves out](docs/dutch-flood.md).
-- For motor, the hail input at least doubles in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
-- The largest rises are for windstorm in Saint Martin, Guadeloupe and Martinique.
+**Almost a third of the factors change.** Of 78 factors, 24 change on 30 January 2027.
+
+| Peril | New | Up | Down | Unchanged |
+|---|---|---|---|---|
+| Windstorm | 0 | 4 | 1 | 18 |
+| Earthquake | 0 | 0 | 1 | 19 |
+| Flood | 7 | 1 | 2 | 11 |
+| Hail | 1 | 5 | 0 | 6 |
+| Subsidence | 1 | 1 | 0 | 0 |
+| Total | 9 | 11 | 4 | 54 |
+
+Flood is new in Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Netherlands.
+
+**The lowest flood factor is Dutch, and it excludes primary dike failure.** It is 0.035%, the lowest of 21. Dutch insurers do not cover property against the failure of a primary dike, so owners retain that risk. See [what the Dutch flood factor leaves out](docs/dutch-flood.md).
+
+**Romania's flood factor falls from 0.30% to 0.13%.** The new factor leaves out what the national pool for compulsory home insurance carries. The old one did not.
+
+**For motor, the hail input at least doubles** in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
+
+**The largest rises are for windstorm in the French Caribbean.** Saint Martin goes from 5.16% to 10%, Guadeloupe from 2.74% to 6% and Martinique from 3.19% to 5%.
+
+This project does not claim that a low factor means a low hazard. A factor only counts insured risk.
 
 ## What is in this folder
 
