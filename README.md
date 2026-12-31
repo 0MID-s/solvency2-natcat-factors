@@ -72,3 +72,7 @@ Source: EIOPA - European Insurance and Occupational Pensions Authority, https://
 Source: EIOPA and ECB, Towards a European system for natural catastrophe risk management, December 2024
 
 **Use of AI:** Claude, an AI model, wrote the code and the first drafts of the texts, and read the two pictures in the law. The author chose the question and set the rules for data and sources.
+
+## Licence
+
+Code and compiled tables: [MIT](LICENSE). The sources keep their own terms, listed in [SOURCES.md](SOURCES.md).

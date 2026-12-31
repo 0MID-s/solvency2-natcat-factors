@@ -28,21 +28,21 @@ Bad years for different risks rarely come together, so the total is smaller than
 | Risk transfer | The owner pays a premium, and the insurer takes on the risk | A factor only counts risk that insurers have taken on |
 | Exclusion | A loss that the policy does not cover | Primary dike failure, for Dutch property |
 | Retention | Risk that is kept instead of passed on | Dutch owners retain the risk of primary dike failure |
-| Government compensation | Public money after a disaster, without a premium. Do not call it state aid: in EU law that means support for companies | The Dutch government decides how much it pays, and the law applies only to uninsurable risks (EIOPA, 4.34) |
+| Government compensation | Public money after a disaster, without a premium. State aid is a narrower term: in EU law it means support for companies | The Dutch government decides how much it pays, and the law applies only to uninsurable risks (EIOPA, 4.34) |
 | National pool | Insurers carry one type of risk together | PAID in Romania carries most flood risk of homes |
 | Protection gap | Economic losses that are not insured | It is wider where a risk is excluded |
 | Accumulation | One event causes many claims at once | A primary dike failure can hit thousands of homes |
 | Moral hazard | People take more risk, or buy less cover, because someone else pays for the loss | The Dutch law should limit it: skipping cover that is on sale brings no compensation |
 | Adverse selection | Low-risk owners stay out, so mainly high-risk owners are insured | Compulsory cover, as in Romania, limits it |
 
-**Be careful with the last two.** They do not explain the low Dutch factor: EIOPA left the risk out because insurers do not cover it (4.35). They describe how owners behave. The source is a [paper by EIOPA and the ECB](https://www.ecb.europa.eu/pub/pdf/other/ecb.climateinsuranceprotectiongap_EIOPA202412~6403e0de2b.en.pdf) of December 2024, pages 11 and 19. It says that compulsory cover limits adverse selection, and does not say why Romania made its cover compulsory.
+**A note on the last two.** They do not explain the low Dutch factor: EIOPA left the risk out because insurers do not cover it (4.35). They describe how owners behave. The source is a [paper by EIOPA and the ECB](https://www.ecb.europa.eu/pub/pdf/other/ecb.climateinsuranceprotectiongap_EIOPA202412~6403e0de2b.en.pdf) of December 2024, pages 11 and 19. It says that compulsory cover limits adverse selection, and does not say why Romania made its cover compulsory.
 
-## Questions you may get
+## Questions and answers
 
 - **Does 0.035% mean that an insurer needs EUR 350 for every EUR 1 million of sum insured?** No. That is the input in step 1, before zone weights and everything after it.
 - **Why is the Dutch flood factor so low?** It excludes primary dike failure, because insurers do not cover property against it. The models also see the remaining Dutch flood risk as local and controllable (EIOPA, 4.72).
 - **Why does Romania fall so much?** Its new factors leave out what PAID, the national pool for homes, covers. The old ones did not.
 - **Is climate change the reason for the changes?** It is one reason. The law also names new data and models.
 - **Why does hail for motor rise where the factor is unchanged?** The law will count motor sums insured 10 times instead of 5.
-- **How do you know that the numbers are right?** A script compared all 78 factors with two official versions of the law, and tests compare them with a second typed list. Two motor numbers are pictures in the law and were read by eye.
-- **What would you do next?** Compare each flood factor with an independent measure of flood hazard, to test how far insured risk and hazard differ.
+- **How were the numbers checked?** A script compared all 78 factors with two official versions of the law, and tests compare them with a second typed list. Two motor numbers are pictures in the law and were read by eye.
+- **What could come next?** Comparing each flood factor with an independent measure of flood hazard, to test how far insured risk and hazard differ.
