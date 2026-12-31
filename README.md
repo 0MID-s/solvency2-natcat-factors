@@ -64,7 +64,7 @@ A script read all 78 factors from two official versions of the law and found no 
 ```
 python3 scripts/read_law.py                    # compare with the law, needs internet
 python3 scripts/read_law.py --consolidated     # compare with the EU's consolidated texts
-python3 -m unittest discover -s tests          # run the tests
+python3 -m unittest discover -s tests          # run the tests, needs Python 3.10 or newer
 ```
 
 The workbook is built with `scripts/build_workbook.py`. It needs one package, listed in `requirements.txt` with its hash.
