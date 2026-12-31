@@ -6,6 +6,8 @@ On 30 January 2027 the EU changes how much capital insurers need for natural dis
 
 A factor is the 1-in-200-year loss as a share of the sum insured in a country. It is part of the Solvency II standard formula, which insurers use if they have no approved internal model.
 
+![Of the EU's 78 natural catastrophe factors, 24 change. Flood: 10 of 21. Hail: 6 of 12. Windstorm: 5 of 23. Subsidence: 2 of 2. Earthquake: 1 of 20.](docs/overview.png)
+
 ## Findings
 
 **Almost a third of the factors change.** Of 78 factors, 24 change on 30 January 2027.
@@ -27,7 +29,7 @@ Flood is new in Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Ne
 
 **For motor, the hail input at least doubles** in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
 
-**The largest rises are for windstorm in the French Caribbean.** Saint Martin goes from 5.16% to 10%, Guadeloupe from 2.74% to 6% and Martinique from 3.19% to 5%.
+**In percentage points, windstorm in the French Caribbean rises most.** Saint Martin goes from 5.16% to 10%, Guadeloupe from 2.74% to 6% and Martinique from 3.19% to 5%. Relative to the old factor, hail in Luxembourg rises most, from 0.03% to 0.10%.
 
 This project does not claim that a low factor means a low hazard. A factor only counts insured risk.
 
