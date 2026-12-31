@@ -54,6 +54,7 @@ This project does not claim that a low factor means a low hazard. A factor only 
 - This covers the standard formula only. Insurers with an approved internal model calculate this differently.
 - Climate change is one of several reasons for the changes. The law also names new data and models (recital 56 of Regulation 2026/269).
 - The old and new factors do not always count the same things. Romania's new factors leave out what the national catastrophe pool for homes covers.
+- A peril can include more than its name says. The old rules did not define the perils. From 30 January 2027, [Article 120(1a)](https://eur-lex.europa.eu/eli/reg_del/2026/269/oj) does: hail includes tornadoes and lightning, and storm surge counts under windstorm where it is material, not under flood.
 - The UK sets its own rules. The EU table only has a factor for risks located there.
 
 ## How the numbers were checked

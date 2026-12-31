@@ -9,7 +9,7 @@ From 30 January 2027 the EU's standard formula for insurers has a flood factor f
 **Two details**
 
 - Motor insurance does cover primary dike failure (4.34). EIOPA still left out all primary floods, so this insured part does not seem to be in the factor either.
-- The new rules define flood without storm surge. Storm surge belongs to windstorm, "where materially present" (Article 120(1a)).
+- The old rules did not define the perils. The new rules define flood without storm surge. Storm surge belongs to windstorm, "where materially present" (Article 120(1a)).
 
 **How certain is the number?** Experts chose it from one official model and two still in development (4.71). The models ranged from 0.028% to somewhere between 0.035% and 0.045%. EIOPA calls 0.035% conservative and says that it may change (4.73).
 
