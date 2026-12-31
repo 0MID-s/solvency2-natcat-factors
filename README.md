@@ -47,7 +47,6 @@ This project does not claim that a low factor means a low hazard. A factor only 
 | [docs/dutch-flood.md](docs/dutch-flood.md) | What the Dutch flood factor leaves out, and why |
 | [docs/check-sheet.md](docs/check-sheet.md) | Links to the law, to look up any number |
 | [SOURCES.md](SOURCES.md) | Sources, terms of use, and what was not compared |
-| [LEARNING.md](LEARNING.md) | The ideas and insurance terms behind the numbers |
 
 ## Limits
 

@@ -11,7 +11,8 @@ raw/
 *.parquet
 # posts and charts, never pushed
 publishing/
-# local tooling and planning files
+# personal notes, local tooling and planning files
+LEARNING.md
 .planning/
 .claude/
 CLAUDE.md
