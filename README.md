@@ -6,7 +6,7 @@
 
 **From 30 January 2027, the EU's standard formula for insurers counts flood in seven more countries. In all, 24 of 78 factors change.** A factor is an input, not a capital charge, and a low factor does not mean a low hazard.
 
-On 30 January 2027 the EU changes how much capital insurers need for natural disasters. This project compares every old and new country factor, taken from the law itself. The factors cover five perils, the insurers' word for causes of loss: windstorm, earthquake, flood, hail and subsidence.
+New EU rules on how much capital insurers need for natural disasters apply from 30 January 2027. This project compares every old and new country factor, taken from the law itself. The factors cover five perils, the insurers' word for causes of loss: windstorm, earthquake, flood, hail and subsidence.
 
 A factor is the 1-in-200-year loss as a share of the sum insured in a country. It is part of the Solvency II standard formula, which insurers use if they have no approved internal model.
 
@@ -31,7 +31,7 @@ Flood is new in Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Ne
 
 **Romania's flood factor falls from 0.30% to 0.13%.** The new factor leaves out what the national pool for compulsory home insurance carries. The old one did not.
 
-**For motor, the hail input at least doubles** in every country that already had a factor. The law will count motor sums insured 10 times instead of 5.
+**For motor, the hail input at least doubles** in every country that already had a factor. The law counts motor sums insured 10 times from 30 January 2027, and 5 times before.
 
 **In percentage points, windstorm in the French Caribbean rises most.** Saint Martin goes from 5.16% to 10%, Guadeloupe from 2.74% to 6% and Martinique from 3.19% to 5%. Relative to the old factor, hail in Luxembourg rises most, from 0.03% to 0.10%.
 

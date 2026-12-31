@@ -1,6 +1,6 @@
 # What the Dutch flood factor leaves out
 
-From 30 January 2027 the EU's standard formula for insurers has a flood factor for the Netherlands: 0.035%. Before that date it has none. The factor is the 1-in-200-year loss as a share of the sum insured there.
+From 30 January 2027 the EU's standard formula for insurers has a flood factor for the Netherlands: 0.035%. The rules before that date have none. The factor is the 1-in-200-year loss as a share of the sum insured there.
 
 **Excluded: primary dike failure.** Primary dikes hold back the North Sea, the large rivers and the lakes. Dutch insurers cover property against floods from heavy rain, small rivers and canals, but not against the failure of a primary dike (4.34). EIOPA, the EU's insurance authority, therefore did not consider this risk (4.35), and the factor does not include it (4.72).
 
