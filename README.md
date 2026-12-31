@@ -2,6 +2,10 @@
 
 **The EU's natural catastrophe factors for insurers, before and after 30 January 2027**
 
+<p><img src="docs/images/cover.png" width="100%" alt="Seven more countries get a flood factor. Map of Europe: Ireland, Luxembourg, Norway, Sweden, Finland, Denmark and the Netherlands in gold, with their factors from 0.17% to 0.035%. In grey, the 14 countries that already had one."></p>
+
+**From 30 January 2027, the EU's standard formula for insurers counts flood in seven more countries. In all, 24 of 78 factors change.** A factor is an input, not a capital charge, and a low factor does not mean a low hazard.
+
 On 30 January 2027 the EU changes how much capital insurers need for natural disasters. This project compares every old and new country factor, taken from the law itself. The factors cover five perils, the insurers' word for causes of loss: windstorm, earthquake, flood, hail and subsidence.
 
 A factor is the 1-in-200-year loss as a share of the sum insured in a country. It is part of the Solvency II standard formula, which insurers use if they have no approved internal model.
